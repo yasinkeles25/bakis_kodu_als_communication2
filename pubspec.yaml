@@ -1,0 +1,40 @@
+name: bakis_kodu
+description: ALS Pro İletişim Uygulaması
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  
+  # Yüz ve Göz Takibi
+  google_mlkit_face_detection: ^0.13.2
+  
+  # Kamera Donanımı
+  camera: ^0.10.5
+  
+  # Metin Okuma (Seslendirme)
+  flutter_tts: ^3.8.3
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  
+  # İkon Oluşturucu Paket
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "app_icon.png"
+  min_sdk_android: 24
